@@ -1,0 +1,144 @@
+{
+  "tasks": 20,
+  "trials_per_task": 3,
+  "runs": 60,
+  "pass@3": {
+    "count": 12,
+    "of": 20,
+    "rate": 0.6
+  },
+  "pass^3": {
+    "count": 10,
+    "of": 20,
+    "rate": 0.5
+  },
+  "per_trial_pass_rate": {
+    "count": 33,
+    "of": 60,
+    "rate": 0.55
+  },
+  "failure_reasons": {
+    "malformed_reply": 14,
+    "wrong_amount": 3,
+    "wrong_name": 3,
+    "step_limit": 3,
+    "wrong_currency": 2,
+    "wrong_domain": 1,
+    "wrong_date": 1
+  },
+  "by_category": {
+    "direct_lookup": {
+      "trials": 15,
+      "passed": 4
+    },
+    "topic_search": {
+      "trials": 15,
+      "passed": 12
+    },
+    "deadline": {
+      "trials": 18,
+      "passed": 11
+    },
+    "no_deadline": {
+      "trials": 12,
+      "passed": 6
+    }
+  },
+  "passes_per_task": {
+    "T01": 0,
+    "T02": 0,
+    "T03": 0,
+    "T04": 3,
+    "T05": 1,
+    "T06": 3,
+    "T07": 3,
+    "T08": 3,
+    "T09": 3,
+    "T10": 0,
+    "T11": 3,
+    "T12": 0,
+    "T13": 2,
+    "T14": 3,
+    "T15": 3,
+    "T16": 0,
+    "T17": 0,
+    "T18": 3,
+    "T19": 3,
+    "T20": 0
+  },
+  "latency_ms": {
+    "median": 10705.5,
+    "p95": 21001.4
+  },
+  "tokens": {
+    "input": 78819,
+    "output": 3907
+  },
+  "cost": null,
+  "cost_unknown_reason": "no per-token price: the model runs locally or is scripted, and hardware/electricity cost is not measured",
+  "reproduce": {
+    "command": "python evaluate.py --host http://localhost:11435",
+    "started_utc": "2026-12-01T15:14:50+00:00",
+    "model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "ollama_version": "0.40.19"
+    },
+    "options": {
+      "temperature": 0.3,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "base_seed": 100,
+    "max_steps": 6,
+    "python": "3.13.7",
+    "corpus_sha256": "3292c3a370e89318ae528cad29a1efaccc15addd2b87417e31bd0b0a6401835d",
+    "tasks_sha256": "a05216c431eb8e9252c148a5512fa0c49b101cef9b73f1e181878a7b035f0a0b",
+    "expected_sha256": "edddb82fd698ea394a0e387ae86439ce1319bbfcf293af95d56baa16b851ce36",
+    "reply_schema": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "tool_call"
+            },
+            "tool": {
+              "enum": [
+                "search_notices",
+                "get_notice",
+                "list_notices"
+              ]
+            },
+            "arguments": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "type",
+            "tool",
+            "arguments"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "final_answer"
+            },
+            "answer": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "answer"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "system_prompt": "You answer questions about domain-name notices. You can only learn what a notice says by using the tools.\n\nTools:\nsearch_notices: Keyword search over notice text (e.g. a domain name or topic words).\n  - query (string, required): search words\n  returns: {\"total_matches\": int, \"results\": [{\"id\", \"title\"}]} - best 5 matches\nget_notice: Read the full text of one notice.\n  - notice_id (string, required): notice ID such as \"n07\"\n  returns: {\"id\": str, \"text\": str}; error \"missing notice\" if the ID does not exist\nlist_notices: List notices, optionally filtered by category.\n  - limit (integer, required): maximum number to return (capped at 20)\n  - category (string, optional): one of: expiry, renewal, transfer, suspension, payment, other\n  returns: {\"total_matches\": int, \"results\": [{\"id\", \"title\"}]}\n\nReply with exactly one JSON object and nothing else, in one of these two forms:\n{\"type\": \"tool_call\", \"tool\": \"<tool name>\", \"arguments\": {...}}\n{\"type\": \"final_answer\", \"answer\": \"<answer as a string>\"}\n\nExample tool call: {\"type\": \"tool_call\", \"tool\": \"get_notice\", \"arguments\": {\"notice_id\": \"n07\"}}\n\nTool results arrive in messages starting with \"Observation:\". If a tool returns an error, you may try again.\nGive the final answer in exactly the format the question asks for."
+  }
+}

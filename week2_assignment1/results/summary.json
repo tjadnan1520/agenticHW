@@ -1,0 +1,429 @@
+{
+  "prompt": {
+    "runs": [
+      {
+        "file": "prompt_run1.jsonl",
+        "calls": 50,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.54,
+        "invalid_rate": 0.45999999999999996,
+        "field_accuracy": 0.44285714285714284,
+        "per_field": {
+          "domain": 0.5,
+          "notice_type": 0.4,
+          "expires_on": 0.46,
+          "registrar": 0.32,
+          "amount_due": 0.5,
+          "currency": 0.48,
+          "action_required": 0.44
+        },
+        "per_type": {
+          "expiry": 0.20408163265306123,
+          "other": 0.5873015873015873,
+          "payment": 0.24489795918367346,
+          "renewal": 0.40816326530612246,
+          "suspension": 0.6666666666666666,
+          "transfer": 0.7755102040816326
+        },
+        "truncated": 0,
+        "extra_keys": 0,
+        "cost_usd": 0.080498,
+        "cost_with_cache_usd": 0.080498,
+        "cached_tokens": 0,
+        "prompt_tokens": 25141,
+        "seconds": 457.08299999999997,
+        "invalid_ids": [
+          "n01",
+          "n02",
+          "n03",
+          "n04",
+          "n06",
+          "n07",
+          "n08",
+          "n09",
+          "n10",
+          "n14",
+          "n15",
+          "n16",
+          "n20",
+          "n21",
+          "n22",
+          "n26",
+          "n33",
+          "n36",
+          "n37",
+          "n40",
+          "n41",
+          "n42",
+          "n49"
+        ]
+      },
+      {
+        "file": "prompt_run2.jsonl",
+        "calls": 100,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.53,
+        "invalid_rate": 0.47,
+        "field_accuracy": 0.4357142857142857,
+        "per_field": {
+          "domain": 0.48,
+          "notice_type": 0.4,
+          "expires_on": 0.43,
+          "registrar": 0.29,
+          "amount_due": 0.51,
+          "currency": 0.49,
+          "action_required": 0.45
+        },
+        "per_type": {
+          "expiry": 0.22448979591836735,
+          "other": 0.5238095238095238,
+          "payment": 0.24489795918367346,
+          "renewal": 0.40816326530612246,
+          "suspension": 0.6666666666666666,
+          "transfer": 0.7653061224489796
+        },
+        "truncated": 0,
+        "extra_keys": 0,
+        "cost_usd": 0.160908,
+        "cost_with_cache_usd": 0.160908,
+        "cached_tokens": 0,
+        "prompt_tokens": 50282,
+        "seconds": 1272.905,
+        "invalid_ids": [
+          "n01",
+          "n01",
+          "n02",
+          "n02",
+          "n03",
+          "n03",
+          "n04",
+          "n04",
+          "n06",
+          "n06",
+          "n07",
+          "n08",
+          "n08",
+          "n09",
+          "n09",
+          "n10",
+          "n10",
+          "n14",
+          "n14",
+          "n15",
+          "n15",
+          "n16",
+          "n16",
+          "n20",
+          "n20",
+          "n21",
+          "n21",
+          "n22",
+          "n22",
+          "n26",
+          "n26",
+          "n33",
+          "n33",
+          "n36",
+          "n36",
+          "n37",
+          "n37",
+          "n40",
+          "n40",
+          "n41",
+          "n41",
+          "n42",
+          "n42",
+          "n49",
+          "n49",
+          "n50",
+          "n50"
+        ]
+      },
+      {
+        "file": "prompt_run3.jsonl",
+        "calls": 100,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.56,
+        "invalid_rate": 0.43999999999999995,
+        "field_accuracy": 0.4542857142857143,
+        "per_field": {
+          "domain": 0.51,
+          "notice_type": 0.4,
+          "expires_on": 0.47,
+          "registrar": 0.32,
+          "amount_due": 0.52,
+          "currency": 0.5,
+          "action_required": 0.46
+        },
+        "per_type": {
+          "expiry": 0.23979591836734693,
+          "other": 0.5873015873015873,
+          "payment": 0.24489795918367346,
+          "renewal": 0.40816326530612246,
+          "suspension": 0.6785714285714286,
+          "transfer": 0.7755102040816326
+        },
+        "truncated": 0,
+        "extra_keys": 0,
+        "cost_usd": 0.16062,
+        "cost_with_cache_usd": 0.16062,
+        "cached_tokens": 0,
+        "prompt_tokens": 50282,
+        "seconds": 1071.1779999999999,
+        "invalid_ids": [
+          "n01",
+          "n01",
+          "n02",
+          "n02",
+          "n03",
+          "n03",
+          "n04",
+          "n04",
+          "n06",
+          "n06",
+          "n07",
+          "n08",
+          "n09",
+          "n09",
+          "n10",
+          "n10",
+          "n14",
+          "n14",
+          "n15",
+          "n15",
+          "n16",
+          "n16",
+          "n20",
+          "n20",
+          "n21",
+          "n21",
+          "n22",
+          "n22",
+          "n26",
+          "n26",
+          "n33",
+          "n33",
+          "n36",
+          "n36",
+          "n37",
+          "n37",
+          "n40",
+          "n40",
+          "n41",
+          "n41",
+          "n42",
+          "n42",
+          "n49",
+          "n49"
+        ]
+      }
+    ],
+    "json_valid_rate": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "schema_valid_rate": {
+      "mean": 0.5433333333333333,
+      "min": 0.53,
+      "max": 0.56
+    },
+    "invalid_rate": {
+      "mean": 0.4566666666666666,
+      "min": 0.43999999999999995,
+      "max": 0.47
+    },
+    "field_accuracy": {
+      "mean": 0.4442857142857143,
+      "min": 0.4357142857142857,
+      "max": 0.4542857142857143
+    },
+    "cost_usd": {
+      "mean": 0.13400866666666666,
+      "min": 0.080498,
+      "max": 0.160908
+    },
+    "cost_with_cache_usd": {
+      "mean": 0.13400866666666666,
+      "min": 0.080498,
+      "max": 0.160908
+    },
+    "seconds": {
+      "mean": 933.722,
+      "min": 457.08299999999997,
+      "max": 1272.905
+    },
+    "per_field_mean": {
+      "domain": 0.49666666666666665,
+      "notice_type": 0.4,
+      "expires_on": 0.4533333333333333,
+      "registrar": 0.31,
+      "amount_due": 0.51,
+      "currency": 0.49,
+      "action_required": 0.45
+    },
+    "per_type_mean": {
+      "expiry": 0.2227891156462585,
+      "other": 0.5661375661375662,
+      "payment": 0.24489795918367346,
+      "renewal": 0.40816326530612246,
+      "suspension": 0.6706349206349206,
+      "transfer": 0.7721088435374149
+    }
+  },
+  "grammar": {
+    "runs": [
+      {
+        "file": "grammar_run1.jsonl",
+        "calls": 84,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "field_accuracy": 0.7653061224489796,
+        "per_field": {
+          "domain": 0.9166666666666666,
+          "notice_type": 0.7142857142857143,
+          "expires_on": 0.7023809523809523,
+          "registrar": 0.5238095238095238,
+          "amount_due": 0.8690476190476191,
+          "currency": 0.7738095238095238,
+          "action_required": 0.8571428571428571
+        },
+        "per_type": {
+          "expiry": 0.6632653061224489,
+          "other": 0.6507936507936508,
+          "payment": 0.7959183673469388,
+          "renewal": 0.7857142857142857,
+          "suspension": 0.8333333333333334,
+          "transfer": 0.9081632653061225
+        },
+        "truncated": 0,
+        "extra_keys": 0,
+        "cost_usd": 0.134476,
+        "cost_with_cache_usd": 0.134476,
+        "cached_tokens": 0,
+        "prompt_tokens": 42086,
+        "seconds": 1019.15,
+        "invalid_ids": []
+      },
+      {
+        "file": "grammar_run2.jsonl",
+        "calls": 100,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "field_accuracy": 0.7442857142857143,
+        "per_field": {
+          "domain": 0.89,
+          "notice_type": 0.64,
+          "expires_on": 0.72,
+          "registrar": 0.46,
+          "amount_due": 0.86,
+          "currency": 0.76,
+          "action_required": 0.88
+        },
+        "per_type": {
+          "expiry": 0.6683673469387755,
+          "other": 0.6349206349206349,
+          "payment": 0.7857142857142857,
+          "renewal": 0.7551020408163265,
+          "suspension": 0.8333333333333334,
+          "transfer": 0.9081632653061225
+        },
+        "truncated": 0,
+        "extra_keys": 0,
+        "cost_usd": 0.16131600000000001,
+        "cost_with_cache_usd": 0.16131600000000001,
+        "cached_tokens": 0,
+        "prompt_tokens": 50282,
+        "seconds": 70537.87700000001,
+        "invalid_ids": []
+      },
+      {
+        "file": "grammar_run3.jsonl",
+        "calls": 100,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "invalid_rate": 0.0,
+        "field_accuracy": 0.75,
+        "per_field": {
+          "domain": 0.9,
+          "notice_type": 0.64,
+          "expires_on": 0.7,
+          "registrar": 0.5,
+          "amount_due": 0.86,
+          "currency": 0.77,
+          "action_required": 0.88
+        },
+        "per_type": {
+          "expiry": 0.6581632653061225,
+          "other": 0.6507936507936508,
+          "payment": 0.7959183673469388,
+          "renewal": 0.7653061224489796,
+          "suspension": 0.8452380952380952,
+          "transfer": 0.9183673469387755
+        },
+        "truncated": 0,
+        "extra_keys": 0,
+        "cost_usd": 0.160956,
+        "cost_with_cache_usd": 0.160956,
+        "cached_tokens": 0,
+        "prompt_tokens": 50282,
+        "seconds": 1139.145,
+        "invalid_ids": []
+      }
+    ],
+    "json_valid_rate": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "schema_valid_rate": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "invalid_rate": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "field_accuracy": {
+      "mean": 0.7531972789115646,
+      "min": 0.7442857142857143,
+      "max": 0.7653061224489796
+    },
+    "cost_usd": {
+      "mean": 0.15224933333333335,
+      "min": 0.134476,
+      "max": 0.16131600000000001
+    },
+    "cost_with_cache_usd": {
+      "mean": 0.15224933333333335,
+      "min": 0.134476,
+      "max": 0.16131600000000001
+    },
+    "seconds": {
+      "mean": 24232.057333333334,
+      "min": 1019.15,
+      "max": 70537.87700000001
+    },
+    "per_field_mean": {
+      "domain": 0.9022222222222223,
+      "notice_type": 0.6647619047619048,
+      "expires_on": 0.7074603174603175,
+      "registrar": 0.4946031746031746,
+      "amount_due": 0.863015873015873,
+      "currency": 0.7679365079365079,
+      "action_required": 0.8723809523809524
+    },
+    "per_type_mean": {
+      "expiry": 0.6632653061224489,
+      "other": 0.6455026455026455,
+      "payment": 0.7925170068027211,
+      "renewal": 0.7687074829931972,
+      "suspension": 0.8373015873015873,
+      "transfer": 0.9115646258503401
+    }
+  }
+}

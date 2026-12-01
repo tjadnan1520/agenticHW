@@ -29,6 +29,7 @@ You never write SQL yourself. Reply with JSON only: {{"action": "<name>"}}"""
 
 ANSWER_PROMPT = """You answer questions about the user's personal expenses.
 Use ONLY the query result you are given and never invent numbers. Amounts are in BDT (taka).
+A total of 0 means nothing was spent, which is a valid answer, not missing data.
 Answer in one or two short sentences."""
 
 
@@ -182,6 +183,17 @@ class Orchestrator:
         if not result["rows"]:
             text = "No matching expenses were found."
             self._trace("tool", "compose_answer: no model needed for an empty result")
+            on_token(text)
+            return done(text)
+
+        rows = result["rows"]
+        if len(rows) == 1 and len(rows[0]) == 1 and isinstance(rows[0][0], (int, float)):
+            value = rows[0][0]
+            shown = f"{value:,.2f}".rstrip("0").rstrip(".") if isinstance(value, float) else f"{value:,}"
+            label = result["columns"][0]
+            text = (f"Result: 0 ({label}). No matching expenses for that request."
+                    if value == 0 else f"Result: {shown} ({label}).")
+            self._trace("tool", "compose_answer: no model needed for a single number")
             on_token(text)
             return done(text)
 

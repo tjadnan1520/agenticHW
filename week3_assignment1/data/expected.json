@@ -1,0 +1,22 @@
+{
+ "T01": {"type": "money", "value": 13.99, "currency": "USD"},
+ "T02": {"type": "domain", "value": "tinkerbox.co.uk"},
+ "T03": {"type": "name", "value": "Namewell", "wrong": ["Porkchop"]},
+ "T04": {"type": "money", "value": 94, "currency": "USD"},
+ "T05": {"type": "money", "value": 1150, "currency": "BDT"},
+ "T06": {"type": "notice_id", "value": "n35"},
+ "T07": {"type": "notice_id", "value": "n44"},
+ "T08": {"type": "domain", "value": "quickloans-now.biz"},
+ "T09": {"type": "notice_id", "value": "n27"},
+ "T10": {"type": "money", "value": 12.99, "currency": "USD"},
+ "T11": {"type": "date", "value": "2026-12-31", "distractors": {"2026-12-01": "gave the sent date instead of the expiry date"}},
+ "T12": {"type": "date", "value": "2026-11-28", "distractors": {"2026-12-02": "gave the domain expiry instead of the invoice due date"}},
+ "T13": {"type": "date", "value": "2027-05-21", "distractors": {"2026-11-10": "gave the suspension date instead of the expiry date"}},
+ "T14": {"type": "date", "value": "2027-12-04", "distractors": {"2026-12-04": "gave the previous expiry instead of the new one"}},
+ "T15": {"type": "date", "value": "2027-03-11", "distractors": {"2027-11-03": "read the MM/DD date as DD/MM"}},
+ "T16": {"type": "date", "value": "2026-12-06"},
+ "T17": {"type": "none"},
+ "T18": {"type": "none"},
+ "T19": {"type": "none"},
+ "T20": {"type": "none", "distractors": {"2026-11-30": "gave the SSL certificate expiry"}}
+}
