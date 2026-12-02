@@ -1,104 +1,102 @@
 # Week 03, Assignment: a three-tool agent over domain-name notices
 
-A small agent loop over the 50 class-2 notices, tested with a scripted model and evaluated with a
-local Ollama model. Standard library only.
+A small agent that answers questions about 50 domain-registrar notices. It extends the Lecture 03
+`run_agent` loop with JSON-Schema tool inputs and outputs, a validating `execute_tool` over an
+allowlisted registry, `tool_call`/`tool_result` messages with call IDs, a schema-validated final
+answer, and one JSONL run record per attempt.
 
-```
-loop.py        agent loop, reply validation, system prompt, per-attempt record
-tools.py       search_notices, get_notice, list_notices and their argument specs
-llm.py         local Ollama adapter (the injectable model used in evaluation)
-test_agent.py  three scripted-model tests
-evaluate.py    one command: 20 tasks x 3 trials, grading, summary
-grader.py      code grader
-data/          notices.json (corpus), tasks.json (20 tasks), expected.json (grader only)
-results/       attempts.jsonl (60 records), grades.jsonl, summary.json, summary.md
-```
+**Results** (`qwen2.5:3b`, 20 tasks x 3 fresh trials): pass@3 = **85.0%** (17/20),
+pass^3 = **55.0%** (11/20), per-trial pass rate = **73.3%** (44/60), median 14.5 s and p95 29.8 s
+per attempt, notional cost $0.025 under the Class 1 ledger.
+Details: [artifacts/results_summary.md](artifacts/results_summary.md).
 
 ## Setup
 
-Python 3.10+ and [Ollama](https://ollama.com). No pip packages.
+Python 3.10+ and [Ollama](https://ollama.com).
 
 ```bash
+python -m venv .venv
+.venv\Scripts\activate            # Linux/macOS: source .venv/bin/activate
+python -m pip install -r requirements.txt
 ollama pull qwen2.5:3b
 ```
 
-## Tests (no network, no model)
+## Commands
 
 ```bash
-python -m unittest -v test_agent
+python -m unittest -v test_agent      # scripted-model tests (no network, no model)
+python -m unittest discover -v        # every test
+python eval/run_eval.py               # 20 tasks x 3 trials -> artifacts/ (overwrites)
+python ask.py "How much is the renewal fee in notice n01?"
 ```
 
-## Ask your own questions
+The submitted run used `--host http://localhost:11435` (a second `ollama serve`).
+Quick check: `python eval/run_eval.py --tasks T01,T05 --trials 1`, but note that this also
+overwrites `artifacts/` unless you pass the `--out`, `--summary-out`, `--manifest-out`,
+`--calls-out` and `--compact-out` options.
 
-```bash
-python ask.py                                               # type questions one by one, 'exit' to quit
-python ask.py "How much is the renewal fee in notice n01?"  # one question
+## Layout
+
 ```
-
-## Evaluation
-
-```bash
-python evaluate.py
+data/notices.json   the 50 notices (id, title, category, text)
+corpus.py           read-only index of the corpus
+schemas.py          every JSON Schema: tools, tool call/result, final answer, run record
+tools.py            the three tools, the registry, execute_tool
+loop.py             run_agent, RunResult
+local_model.py      Ollama adapter
+ask.py              ask your own questions and see every step
+test_agent.py       scripted-model tests
+tests/              tool, grader, metric and harness tests
+eval/               tasks.py, graders.py, metrics.py, run_eval.py, export_compact.py
+artifacts/          output of the submitted evaluation
 ```
-
-Useful options: `--model`, `--host`, `--trials`, `--max-steps` (default 6), `--temperature`,
-`--seed`, `--limit N --out smoke` (smoke test), `--overwrite` (needed to replace `results/`).
-
-The committed results were produced with `--host http://localhost:11435`, a second `ollama serve`
-pointed at the local model directory. The exact command is recorded in `results/summary.md`.
 
 ## Tools
 
-| Tool | Arguments | Result |
-|---|---|---|
-| `search_notices` | `query` (string, required) | `{total_matches, results: [{id, title}]}`, best 5 |
-| `get_notice` | `notice_id` (string, required) | `{id, text}`; error `missing notice` for an unknown ID |
-| `list_notices` | `limit` (integer, required, capped at 20), `category` (string, optional) | `{total_matches, results: [{id, title}]}` |
+| Tool | Arguments | Result | Errors |
+|---|---|---|---|
+| `search_notices` | `query` (string, required) | `{query, count, results: [{notice_id, title}]}`: case-insensitive substring match on title or text | rejected by schema if blank |
+| `get_notice` | `notice_id` (required, `^n[0-9]{2}$`) | `{notice_id, title, category, text}` | `NOTICE_NOT_FOUND` |
+| `list_notices` | `limit` (integer >= 1, required, capped at 50), `category` (optional) | `{category, count, results}` | rejected by schema |
 
-Categories: expiry, renewal, transfer, suspension, payment, other.
+Categories: expiry, other, payment, renewal, suspension, transfer.
 
-## Loop behaviour
+## Messages and loop
 
-- The model must reply with one JSON object: `tool_call` (`tool`, `arguments`) or `final_answer`
-  (`answer`).
-- A tool runs only if it is registered and its arguments match the spec (required present, correct
-  type, no unknown names). Anything else ends the attempt as `malformed_reply`.
-- A tool result or exception goes back as `Observation: {"ok": ..., ...}`; exceptions never crash
-  the loop.
-- One model request is one step, including the final answer. At the cap the status is `step_limit`.
-- The model is any object with `complete(messages) -> ModelReply`.
+- Tool call: `{"type": "tool_call", "name": ..., "arguments": {...}}`
+- Observation: `{"type": "tool_result", "tool_call_id": ..., "ok": true, "data": {...}}`, or
+  `"ok": false` with `error: {code, message, retryable}`
+- Final answer: `{"type": "final", "answer": {"notice_ids": [...], "deadline": "YYYY-MM-DD" or null, "text": ...}}`
+- Every model request is one step (default cap 6). A run ends as `completed`,
+  `malformed_reply`, `step_limit` or `model_error`. An invalid reply never runs a tool.
 
-## Record format (one JSON line per attempt)
+## Output files
 
-`task_id`, `run_id`, `status`, `final_answer`, `error`, `steps`, `tool_calls`,
-`tokens {input, output, unknown_reason}`, `cost` (always `null`), `cost_unknown_reason`,
-`wall_clock_ms`, `trace` (each reply, tool call, observation and tool time).
-
-A fourth status, `model_error`, covers an infrastructure failure (server down or timeout), so that
-every attempt still leaves a record. `evaluate.py` warns if any run ends this way.
+| File | One entry per |
+|---|---|
+| `eval_run.jsonl` | attempt (60), with the full trace and grading |
+| `run_summaries.json` | attempt (60), short form |
+| `tool_calls.jsonl` | **executed tool call** (98), so one attempt can have several lines |
+| `results_summary.md` | the run: metrics, failures, per-task result |
+| `run_manifest.json` | settings and full system prompt needed to reproduce |
 
 ## Tasks and grading
 
-20 tasks: 5 direct lookup, 5 topic search, 6 deadline with distracting dates, 4 with no deadline.
-T05 and T10 inject a one-time `TimeoutError` through their fixture. Tools are rebuilt for every
-trial, which resets that state.
+| Tasks | Group | Passes when |
+|---|---|---|
+| T01-T05 | direct lookup | `text` has the right amount, domain or company, and `notice_ids` includes the notice |
+| T06-T10 | topic search | the right notice ID, domain or amount |
+| T11-T16 | deadline with distracting dates | `deadline` equals the date asked for |
+| T17-T20 | no deadline | `deadline` is `null` and `notice_ids` includes the notice |
 
-Expected answers live only in `data/expected.json`, read by the grader after each run. The grader
-parses the answer (date, amount with currency, domain, notice ID, company name, or `NONE`) and
-records a reason such as `distractor_date`, `invented_deadline` or `wrong_amount`.
+T05 and T10 make one tool raise `TimeoutError` on its first call. The expected answers are in
+`eval/tasks.py`, which only the graders use; prompts never contain them.
 
-Metrics: **pass@3** = tasks passing at least once / 20, **pass^3** = tasks passing all three times
-/ 20, **per-trial pass rate** = passing trials / 60. p95 latency uses the nearest-rank method.
+## Failures and limitations
 
-## Notes and limitations
-
-- No staff `loop.py` was available in this repository, so `loop.py` was written from the
-  assignment description.
-- The class-2 corpus has only `id` and `text`. `title` (first ~70 characters) and `category`
-  (class-2 `notice_type` label) were added in `data/notices.json`.
-- Ollama's `format` option constrains replies to the two JSON shapes. It does not check tool
-  arguments; the loop does that.
-- Prompt change after a 5-task smoke test: `qwen2.5:3b` produced a broken argument key
-  (`"notice_id: "`) on some tasks, with and without the format constraint. One example tool call
-  (using a notice no task asks about) was added to the system prompt. The smoke test used
-  evaluation tasks, so read the scores as slightly optimistic for unseen tasks.
+- `search_notices` matches the whole query as one substring, so a multi-word query often finds
+  nothing. In some failed trials (for example T09, T13, T19) the model then gave up.
+- In T17-T19 some trials answered correctly that there is no date, or found nothing, but left
+  `notice_ids` empty, which fails the grader.
+- T14 hit the step cap twice.
+- Amount, domain and company answers are checked by pattern matching on `text`.

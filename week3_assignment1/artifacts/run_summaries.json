@@ -1,0 +1,2228 @@
+[
+  {
+    "task_id": "T01",
+    "run_id": "T01-t1-85be080a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01"
+      ],
+      "deadline": "2027-01-14",
+      "text": "The renewal fee for n01 is USD 13.99."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1817,
+      "output_tokens": 82
+    },
+    "cost_usd": 0.00032175,
+    "wall_clock_ms": 16378,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T01",
+    "run_id": "T01-t2-55fe6e38",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01"
+      ],
+      "deadline": "2027-01-14",
+      "text": "Renewal fee for the domain rahmantraders.com is USD 13.99."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1817,
+      "output_tokens": 87
+    },
+    "cost_usd": 0.00032475,
+    "wall_clock_ms": 16234,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T01",
+    "run_id": "T01-t3-79f72299",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01"
+      ],
+      "deadline": "2027-01-14",
+      "text": "Renew now for USD 13.99 to keep your website and email running."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1817,
+      "output_tokens": 85
+    },
+    "cost_usd": 0.00032355,
+    "wall_clock_ms": 15915,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T02",
+    "run_id": "T02-t1-12240a10",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n12"
+      ],
+      "deadline": "2027-02-22",
+      "text": "The domain tinkerbox.co.uk is set to expire on February 22, 2027."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1784,
+      "output_tokens": 89
+    },
+    "cost_usd": 0.000321,
+    "wall_clock_ms": 17005,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T02",
+    "run_id": "T02-t2-dc08e6d8",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n12"
+      ],
+      "deadline": "2027-02-22",
+      "text": "tinkerbox.co.uk is set to expire on February 22, 2027."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1784,
+      "output_tokens": 87
+    },
+    "cost_usd": 0.0003198,
+    "wall_clock_ms": 14515,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T02",
+    "run_id": "T02-t3-ecf9e7bd",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n12"
+      ],
+      "deadline": "2027-02-22",
+      "text": "The domain tinkerbox.co.uk is set to expire on 22nd February 2027."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1784,
+      "output_tokens": 89
+    },
+    "cost_usd": 0.000321,
+    "wall_clock_ms": 12433,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T03",
+    "run_id": "T03-t1-40f7bd2d",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n23"
+      ],
+      "deadline": "1950-01-01",
+      "text": "Namewell sent notice n23, confirming the successful transfer of the domain marigold-events.com."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1779,
+      "output_tokens": 88
+    },
+    "cost_usd": 0.00031965,
+    "wall_clock_ms": 12166,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T03",
+    "run_id": "T03-t2-3d1bdae5",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n23"
+      ],
+      "deadline": "2028-05-19",
+      "text": "Namewell sent notice n23 for the domain marigold-events.com."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1779,
+      "output_tokens": 83
+    },
+    "cost_usd": 0.00031665,
+    "wall_clock_ms": 11572,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T03",
+    "run_id": "T03-t3-d536b6bb",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n23"
+      ],
+      "deadline": null,
+      "text": "Namewell sent notice n23, which was about the transfer of the domain marigold-events.com."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1779,
+      "output_tokens": 79
+    },
+    "cost_usd": 0.00031425,
+    "wall_clock_ms": 11176,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T04",
+    "run_id": "T04-t1-458211a0",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n14"
+      ],
+      "deadline": null,
+      "text": "A total of $94 must be paid according to the notice."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1834,
+      "output_tokens": 70
+    },
+    "cost_usd": 0.0003171,
+    "wall_clock_ms": 12482,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T04",
+    "run_id": "T04-t2-d656333c",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n14"
+      ],
+      "deadline": null,
+      "text": "The total amount that must be paid according to notice n14 is USD 94.00."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1834,
+      "output_tokens": 78
+    },
+    "cost_usd": 0.0003219,
+    "wall_clock_ms": 11622,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T04",
+    "run_id": "T04-t3-f97d94fb",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n14"
+      ],
+      "deadline": null,
+      "text": "A total of $94 must be paid for the redemption and renewal."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1834,
+      "output_tokens": 71
+    },
+    "cost_usd": 0.0003177,
+    "wall_clock_ms": 10931,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T05",
+    "run_id": "T05-t1-9fab2891",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n02"
+      ],
+      "deadline": "2027-05-02",
+      "text": "Renewal fee for the domain dhakabakery.com.bd is Tk 1,150."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2855,
+      "output_tokens": 116
+    },
+    "cost_usd": 0.00049785,
+    "wall_clock_ms": 19094,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "TEMPORARY_TIMEOUT"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T05",
+    "run_id": "T05-t2-3d2a014e",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n02"
+      ],
+      "deadline": "2027-05-02",
+      "text": "Renewal fee for the domain is Tk 1,150."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2855,
+      "output_tokens": 109
+    },
+    "cost_usd": 0.00049365,
+    "wall_clock_ms": 17128,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "TEMPORARY_TIMEOUT"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T05",
+    "run_id": "T05-t3-bc2321b0",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n02"
+      ],
+      "deadline": null,
+      "text": "Tk 1,150 (Taka) is the renewal fee stated in notice n02."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2855,
+      "output_tokens": 105
+    },
+    "cost_usd": 0.00049125,
+    "wall_clock_ms": 18130,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "TEMPORARY_TIMEOUT"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T06",
+    "run_id": "T06-t1-30dacd5a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n35"
+      ],
+      "deadline": null,
+      "text": "The notice about a court order is for the domain fake-pharma-deals.shop."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1731,
+      "output_tokens": 71
+    },
+    "cost_usd": 0.00030225,
+    "wall_clock_ms": 13874,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T06",
+    "run_id": "T06-t2-d47d3a0e",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n35"
+      ],
+      "deadline": null,
+      "text": "n35 is a court order notice for the domain fake-pharma-deals.shop."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1731,
+      "output_tokens": 72
+    },
+    "cost_usd": 0.00030285,
+    "wall_clock_ms": 12692,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T06",
+    "run_id": "T06-t3-2d9d2b15",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n35"
+      ],
+      "deadline": null,
+      "text": "The notice n35 is about a court order against the domain fake-pharma-deals.shop."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1731,
+      "output_tokens": 74
+    },
+    "cost_usd": 0.00030405,
+    "wall_clock_ms": 10597,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T07",
+    "run_id": "T07-t1-04a149b8",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n44"
+      ],
+      "deadline": null,
+      "text": "The notice for greenmile-logistics.com states that WHOIS privacy has been enabled."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1731,
+      "output_tokens": 73
+    },
+    "cost_usd": 0.00030345,
+    "wall_clock_ms": 10825,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T07",
+    "run_id": "T07-t2-9dfca82b",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n44"
+      ],
+      "deadline": null,
+      "text": "The notice with ID n44 enabled WHOIS privacy for the domain greenmile-logistics.com."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1731,
+      "output_tokens": 76
+    },
+    "cost_usd": 0.00030525,
+    "wall_clock_ms": 11129,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T07",
+    "run_id": "T07-t3-a8c971eb",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found mentioning WHOIS privacy was enabled."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1704,
+      "output_tokens": 63
+    },
+    "cost_usd": 0.0002934,
+    "wall_clock_ms": 9528,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T08",
+    "run_id": "T08-t1-886eb9be",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n30"
+      ],
+      "deadline": null,
+      "text": "The domain quickloans-now.biz was suspended due to phishing reports."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1741,
+      "output_tokens": 69
+    },
+    "cost_usd": 0.00030255,
+    "wall_clock_ms": 10577,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T08",
+    "run_id": "T08-t2-54688610",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n30"
+      ],
+      "deadline": null,
+      "text": "The domain quickloans-now.biz was suspended for phishing reports."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1741,
+      "output_tokens": 68
+    },
+    "cost_usd": 0.00030195,
+    "wall_clock_ms": 10253,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T08",
+    "run_id": "T08-t3-25e80fdf",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found for domains suspended due to phishing reports."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1712,
+      "output_tokens": 63
+    },
+    "cost_usd": 0.0002946,
+    "wall_clock_ms": 9956,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T09",
+    "run_id": "T09-t1-756463b8",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found that describe a transfer failure due to the domain being locked."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1710,
+      "output_tokens": 68
+    },
+    "cost_usd": 0.0002973,
+    "wall_clock_ms": 10307,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T09",
+    "run_id": "T09-t2-5827878d",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found that report a transfer failure due to a locked domain."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1710,
+      "output_tokens": 67
+    },
+    "cost_usd": 0.0002967,
+    "wall_clock_ms": 10043,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T09",
+    "run_id": "T09-t3-b5f123fd",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found that report a transfer failure due to a locked domain."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1710,
+      "output_tokens": 67
+    },
+    "cost_usd": 0.0002967,
+    "wall_clock_ms": 9612,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T10",
+    "run_id": "T10-t1-daa9d1da",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n38"
+      ],
+      "deadline": null,
+      "text": "We've refunded $12.99 for the cancelled service."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2802,
+      "output_tokens": 93
+    },
+    "cost_usd": 0.0004761,
+    "wall_clock_ms": 15640,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "TEMPORARY_TIMEOUT"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T10",
+    "run_id": "T10-t2-b4fcb8d4",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n38"
+      ],
+      "deadline": null,
+      "text": "The refund was $12.99, paid in USD."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2802,
+      "output_tokens": 93
+    },
+    "cost_usd": 0.0004761,
+    "wall_clock_ms": 15136,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "TEMPORARY_TIMEOUT"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T10",
+    "run_id": "T10-t3-2e1c3ce4",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n38"
+      ],
+      "deadline": null,
+      "text": "We've refunded $12.99 for the cancelled service."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2802,
+      "output_tokens": 93
+    },
+    "cost_usd": 0.0004761,
+    "wall_clock_ms": 15751,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "TEMPORARY_TIMEOUT"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T11",
+    "run_id": "T11-t1-1883c88d",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n04"
+      ],
+      "deadline": "2026-12-01",
+      "text": "The domain mysticlens.photo will expire on December 1, 2026."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1747,
+      "output_tokens": 88
+    },
+    "cost_usd": 0.00031485,
+    "wall_clock_ms": 11757,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T11",
+    "run_id": "T11-t2-4e813d53",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n04"
+      ],
+      "deadline": "2026-12-31",
+      "text": "The domain mysticlens.photo expires on 31 December 2026."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2878,
+      "output_tokens": 113
+    },
+    "cost_usd": 0.0004995,
+    "wall_clock_ms": 18089,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T11",
+    "run_id": "T11-t3-36f40e8b",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n04"
+      ],
+      "deadline": "2026-12-31",
+      "text": "mysticlens.photo expires on 31 December 2026."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2878,
+      "output_tokens": 112
+    },
+    "cost_usd": 0.0004989,
+    "wall_clock_ms": 17640,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T12",
+    "run_id": "T12-t1-21f13137",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n36"
+      ],
+      "deadline": "2026-11-28",
+      "text": "The invoice for domain renewal must be paid by 28 November 2026."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1808,
+      "output_tokens": 85
+    },
+    "cost_usd": 0.0003222,
+    "wall_clock_ms": 12321,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T12",
+    "run_id": "T12-t2-84e4e97e",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n36"
+      ],
+      "deadline": "2026-11-28",
+      "text": "The invoice must be paid by 28 November 2026."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1808,
+      "output_tokens": 82
+    },
+    "cost_usd": 0.0003204,
+    "wall_clock_ms": 11917,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T12",
+    "run_id": "T12-t3-b058fcf7",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n36"
+      ],
+      "deadline": "2026-11-28",
+      "text": "The invoice for the domain renewal must be paid by 28 November 2026."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1808,
+      "output_tokens": 86
+    },
+    "cost_usd": 0.0003228,
+    "wall_clock_ms": 12065,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T13",
+    "run_id": "T13-t1-4e1b1347",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "There are no notices that mention 'travelbuddy.com.bd expire'."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1710,
+      "output_tokens": 70
+    },
+    "cost_usd": 0.0002985,
+    "wall_clock_ms": 10034,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T13",
+    "run_id": "T13-t2-f42e2b05",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n32"
+      ],
+      "deadline": "2105-05-21",
+      "text": "The domain travelbuddy.com.bd will expire on 21 May 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2847,
+      "output_tokens": 115
+    },
+    "cost_usd": 0.00049605,
+    "wall_clock_ms": 18094,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T13",
+    "run_id": "T13-t3-7ee138cf",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n32"
+      ],
+      "deadline": "2105-05-21",
+      "text": "Domain travelbuddy.com.bd will expire on 2027-05-21."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2847,
+      "output_tokens": 116
+    },
+    "cost_usd": 0.00049665,
+    "wall_clock_ms": 18498,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T14",
+    "run_id": "T14-t1-f4fc13d4",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01"
+      ],
+      "deadline": "2027-01-14",
+      "text": "Your domain riverbend-farm.org will expire on 14 January 2027, and you can renew it now for USD 13.99."
+    },
+    "model_steps": 5,
+    "tool_calls_requested": 4,
+    "tool_calls_executed": 4,
+    "usage": {
+      "input_tokens": 5172,
+      "output_tokens": 208
+    },
+    "cost_usd": 0.0009006,
+    "wall_clock_ms": 36646,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T14",
+    "run_id": "T14-t2-c69a6e0e",
+    "status": "step_limit",
+    "final_answer": null,
+    "model_steps": 6,
+    "tool_calls_requested": 6,
+    "tool_calls_executed": 6,
+    "usage": {
+      "input_tokens": 6694,
+      "output_tokens": 191
+    },
+    "cost_usd": 0.0011187,
+    "wall_clock_ms": 38207,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "tool_call",
+        "call_id": "call_5",
+        "outcome": "ok"
+      },
+      {
+        "step": 6,
+        "decision": "tool_call",
+        "call_id": "call_6",
+        "outcome": "ok"
+      }
+    ]
+  },
+  {
+    "task_id": "T14",
+    "run_id": "T14-t3-1aa785e2",
+    "status": "step_limit",
+    "final_answer": null,
+    "model_steps": 6,
+    "tool_calls_requested": 6,
+    "tool_calls_executed": 6,
+    "usage": {
+      "input_tokens": 6414,
+      "output_tokens": 189
+    },
+    "cost_usd": 0.0010755,
+    "wall_clock_ms": 31860,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "tool_call",
+        "call_id": "call_5",
+        "outcome": "ok"
+      },
+      {
+        "step": 6,
+        "decision": "tool_call",
+        "call_id": "call_6",
+        "outcome": "ok"
+      }
+    ]
+  },
+  {
+    "task_id": "T15",
+    "run_id": "T15-t1-adee36da",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n09"
+      ],
+      "deadline": "2027-03-11",
+      "text": "The expiry date for hillview-school.org is March 11, 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2845,
+      "output_tokens": 114
+    },
+    "cost_usd": 0.00049515,
+    "wall_clock_ms": 19489,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T15",
+    "run_id": "T15-t2-82530c1e",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n09"
+      ],
+      "deadline": "2027-03-11",
+      "text": "The expiry date for hillview-school.org is March 11, 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2845,
+      "output_tokens": 114
+    },
+    "cost_usd": 0.00049515,
+    "wall_clock_ms": 18144,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T15",
+    "run_id": "T15-t3-1da4b2a5",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n09"
+      ],
+      "deadline": "2027-03-11",
+      "text": "The expiry date for the hillview-school.org domain is March 11, 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2845,
+      "output_tokens": 116
+    },
+    "cost_usd": 0.00049635,
+    "wall_clock_ms": 18232,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T16",
+    "run_id": "T16-t1-9e72f365",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n31"
+      ],
+      "deadline": "2026-12-06",
+      "text": "The domain will be suspended on 6 December 2026 if the email is not verified."
+    },
+    "model_steps": 4,
+    "tool_calls_requested": 3,
+    "tool_calls_executed": 3,
+    "usage": {
+      "input_tokens": 3923,
+      "output_tokens": 144
+    },
+    "cost_usd": 0.00067485,
+    "wall_clock_ms": 23891,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T16",
+    "run_id": "T16-t2-60c7eda7",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n31"
+      ],
+      "deadline": "2026-12-06",
+      "text": "The domain meghnashop.com will be suspended on 6 December 2026 if the contact email is not verified."
+    },
+    "model_steps": 5,
+    "tool_calls_requested": 4,
+    "tool_calls_executed": 4,
+    "usage": {
+      "input_tokens": 5131,
+      "output_tokens": 179
+    },
+    "cost_usd": 0.00087705,
+    "wall_clock_ms": 29810,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T16",
+    "run_id": "T16-t3-6e676db9",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n31"
+      ],
+      "deadline": "2026-12-06",
+      "text": "The domain will be suspended on 6 December 2026 if the email is not verified within 15 days."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1801,
+      "output_tokens": 92
+    },
+    "cost_usd": 0.00032535,
+    "wall_clock_ms": 19437,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T17",
+    "run_id": "T17-t1-387010ec",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n19"
+      ],
+      "deadline": null,
+      "text": "There is no notice for n19 related to quantumleaf.ai."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1738,
+      "output_tokens": 73
+    },
+    "cost_usd": 0.0003045,
+    "wall_clock_ms": 14504,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T17",
+    "run_id": "T17-t2-418f7b59",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notice for n19 on quantumleaf.ai states a new expiry date."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1738,
+      "output_tokens": 71
+    },
+    "cost_usd": 0.0003033,
+    "wall_clock_ms": 12189,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T17",
+    "run_id": "T17-t3-6cfcd078",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n19"
+      ],
+      "deadline": null,
+      "text": "Notice n19 does not state any new expiry date for quantumleaf.ai."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1738,
+      "output_tokens": 75
+    },
+    "cost_usd": 0.0003057,
+    "wall_clock_ms": 15910,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T18",
+    "run_id": "T18-t1-5d0bde5e",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n44"
+      ],
+      "deadline": null,
+      "text": "No deadline is stated in the notice for n44."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2820,
+      "output_tokens": 95
+    },
+    "cost_usd": 0.00048,
+    "wall_clock_ms": 22142,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T18",
+    "run_id": "T18-t2-c3ea87ee",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notice with ID n44 was found in the corpus."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2820,
+      "output_tokens": 92
+    },
+    "cost_usd": 0.0004782,
+    "wall_clock_ms": 19681,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T18",
+    "run_id": "T18-t3-2d3cd914",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n44"
+      ],
+      "deadline": null,
+      "text": "Notice n44 does not specify any deadline."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2820,
+      "output_tokens": 93
+    },
+    "cost_usd": 0.0004788,
+    "wall_clock_ms": 18138,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T19",
+    "run_id": "T19-t1-4d17aebf",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No expiry notice found for the domain kathakali-arts.in."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1752,
+      "output_tokens": 72
+    },
+    "cost_usd": 0.000306,
+    "wall_clock_ms": 12546,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T19",
+    "run_id": "T19-t2-7468415b",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No expiry date is stated for the domain kathakali-arts.in according to the notices."
+    },
+    "model_steps": 4,
+    "tool_calls_requested": 3,
+    "tool_calls_executed": 3,
+    "usage": {
+      "input_tokens": 4095,
+      "output_tokens": 135
+    },
+    "cost_usd": 0.00069525,
+    "wall_clock_ms": 24179,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T19",
+    "run_id": "T19-t3-a625d1b6",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n50"
+      ],
+      "deadline": null,
+      "text": "The domain kathakali-arts.in does not have an expiry date mentioned in the notices."
+    },
+    "model_steps": 4,
+    "tool_calls_requested": 3,
+    "tool_calls_executed": 3,
+    "usage": {
+      "input_tokens": 4095,
+      "output_tokens": 139
+    },
+    "cost_usd": 0.00069765,
+    "wall_clock_ms": 23717,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T20",
+    "run_id": "T20-t1-7857f3b7",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n49"
+      ],
+      "deadline": null,
+      "text": "Notice n49 does not state an expiry date for the domain itself."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1756,
+      "output_tokens": 71
+    },
+    "cost_usd": 0.000306,
+    "wall_clock_ms": 11243,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T20",
+    "run_id": "T20-t2-28269c0a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n49"
+      ],
+      "deadline": null,
+      "text": "Notice n49 does not specify an expiry date for the domain itself."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1758,
+      "output_tokens": 72
+    },
+    "cost_usd": 0.0003069,
+    "wall_clock_ms": 10032,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T20",
+    "run_id": "T20-t3-5b87e19e",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n49"
+      ],
+      "deadline": null,
+      "text": "Notice n49 does not specify an expiry date for the domain itself, only for the SSL certificate."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1758,
+      "output_tokens": 78
+    },
+    "cost_usd": 0.0003105,
+    "wall_clock_ms": 10437,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  }
+]

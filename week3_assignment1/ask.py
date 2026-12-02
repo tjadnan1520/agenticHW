@@ -7,21 +7,22 @@ import argparse
 import json
 import sys
 
-from llm import OllamaModel
+from local_model import MODEL, OLLAMA_HOST, make_ollama_model
 from loop import DEFAULT_MAX_STEPS, run_agent
-from tools import build_tools
+from schemas import MODEL_REPLY_SCHEMA
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("question", nargs="?")
-    parser.add_argument("--model", default="qwen2.5:3b")
-    parser.add_argument("--host", default="http://localhost:11434")
+    parser.add_argument("--model", default=MODEL)
+    parser.add_argument("--host", default=OLLAMA_HOST)
     parser.add_argument("--max-steps", type=int, default=DEFAULT_MAX_STEPS)
     args = parser.parse_args()
-    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-    model = OllamaModel(args.model, args.host, temperature=0.3, num_ctx=8192, num_predict=256)
+    model = make_ollama_model(model=args.model, host=args.host, response_format=MODEL_REPLY_SCHEMA,
+                              options={"temperature": 0.7, "num_ctx": 8192})
     if args.question:
         answer(model, args.question, args.max_steps)
         return
@@ -40,17 +41,17 @@ def main():
 
 
 def answer(model, question, max_steps):
-    record = run_agent(model, build_tools(), "manual", question, max_steps=max_steps)
-    for step in record["trace"]:
-        print(f"step {step['step']} model: {step['reply']}")
-        if "observation" in step:
-            print("       tool :", json.dumps(step["observation"], ensure_ascii=False))
-    print(f"\nstatus      : {record['status']}")
-    print(f"final_answer: {record['final_answer']}")
-    if record["error"]:
-        print(f"error       : {record['error']}")
-    print(f"steps={record['steps']} tool_calls={record['tool_calls']} "
-          f"time={record['wall_clock_ms'] / 1000:.1f}s")
+    result = run_agent(question, model, max_steps=max_steps)
+    for step in result.steps:
+        print(f"step {step['step']} model: {step.get('model_reply', '')}")
+        if "tool_result" in step:
+            print("       tool :", json.dumps(step["tool_result"], ensure_ascii=False))
+        if "reason" in step:
+            print("       error:", step["reason"])
+    print(f"\nstatus      : {result.status}")
+    print("final_answer:", json.dumps(result.final_answer, ensure_ascii=False))
+    print(f"steps={result.model_steps} tool_calls={result.tool_calls_executed} "
+          f"time={result.wall_clock_ms / 1000:.1f}s")
 
 
 if __name__ == "__main__":
